@@ -1,1 +1,3 @@
-<img width="1347" height="547" alt="image" src="https://github.com/user-attachments/assets/e330a3a0-f612-4418-907a-73491b6bee81" />
+DIAGRAMA UML VISUAL# 
+
+<img width="1371" height="523" alt="image" src="https://github.com/user-attachments/assets/185ab46c-ff24-4ed1-b69b-e472af6725d7" />
