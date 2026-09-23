@@ -1,3 +1,3 @@
 **DIAGRAMA**
 
-<img width="1371" height="523" alt="image" src="https://github.com/user-attachments/assets/185ab46c-ff24-4ed1-b69b-e472af6725d7" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e1de170d-fbd8-4a72-9f99-11183b034757" />
